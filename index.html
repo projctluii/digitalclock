@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Marquez Digital Clock</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="clock-container">
+    
+    <div id="clock" class="glitch">00:00:00</div>
+    <button id="toggleBtn">24H MODE</button>
+  
+    <div class="timer-section">
+      <h3>COUNTDOWN TIMER</h3>
+      <div class="timer-display" id="timerDisplay">00:00</div>
+
+      <div class="timer-inputs">
+        <input type="number" id="minutesInput" placeholder="Minutes" min="0">
+        <input type="number" id="secondsInput" placeholder="Seconds" min="0" max="59">
+      </div>
+
+      <div class="timer-buttons">
+        <button id="startTimer">START</button>
+        <button id="pauseTimer">PAUSE</button>
+        <button id="resetTimer">RESET</button>
+      </div>
+    </div>
+
+    <div class="glow-bar"></div>
+  </div>
+
+  <audio id="alarmSound" src="https://assets.mixkit.co/active_storage/sfx/2869/2869-preview.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
